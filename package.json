@@ -1,0 +1,10 @@
+{
+  "name": "portfolio-ruvethika",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix @ run dev",
+    "build": "npm --prefix @ run build",
+    "lint": "npm --prefix @ run lint",
+    "preview": "npm --prefix @ run preview"
+  }
+}
